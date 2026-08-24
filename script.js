@@ -2,14 +2,14 @@
   EDIT ONLY THIS SECTION FOR EACH CUSTOMER.
 */
 const business = {
-  companyName: "Your Company Name",
-  initials: "YN",
+  companyName: "MOBILESTORE.PK",
+  initials: "MS.PK",
   tagline: "Connect with us",
 
-  review: "https://g.page/YOUR-REVIEW-LINK/review",
-  instagram: "https://instagram.com/YOUR-USERNAME",
-  tiktok: "https://tiktok.com/@YOUR-USERNAME",
-  website: "https://yourwebsite.com"
+  review: "https://search.google.com/local/writereview?placeid=ChIJU6o1zuqV3zgRe-1ZMSsl4R8",
+  instagram: "https://www.instagram.com/mobile.store.pk?igsi=MWJwN2ZoNDd1Y3c3bQ==",
+  facebook: "https://facebook.com/mobilestore.pk",
+  website: "https://mobilestorepk.com/"
 };
 
 /* Do not edit below this line. */
